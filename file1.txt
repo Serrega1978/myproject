@@ -1,1 +1,3 @@
 Source file1
+This is now line in this file
+bla bla bla
